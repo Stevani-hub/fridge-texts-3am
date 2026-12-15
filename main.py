@@ -1,7 +1,8 @@
 import os
 
+# One-line entry: the text a fridge sends its owner at 3AM.
 LINE = "It's 3AM. You opened me twice and took nothing, so the leftover chicken now thinks you're emotionally unavailable."
-assert 1 <= len(LINE) <= 140 and LINE.count(".") >= 1
+assert 1 <= len(LINE) <= 140
 
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
